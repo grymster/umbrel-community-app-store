@@ -2,7 +2,7 @@ manifestVersion: 1
 id: grymster-freellmapi
 name: FreeLLMAPI
 category: ai
-version: "0.16.78"
+version: "v0.16.84"
 tagline: One OpenAI-compatible endpoint for 87 free LLM providers
 description: >-
   FreeLLMAPI aggregates the free tiers of 87 LLM providers (1,313 model endpoints,
