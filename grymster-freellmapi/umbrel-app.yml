@@ -30,7 +30,7 @@ support: https://github.com/tashfeenahmed/freellmapi/issues
 port: 8089
 icon: https://cdn.jsdelivr.net/gh/tashfeenahmed/freellmapi@v0.16.78/client/public/favicon.svg
 gallery:
-  - 1.png
+  - https://raw.githubusercontent.com/grymster/umbrel-community-app-store/refs/heads/main/grymster-freellmapi/1.png
 path: ""
 defaultWithApp: []
 submitter: grymster
